@@ -10,11 +10,11 @@
 
 <h3>Main languages:</h3>
 
-[![Programming Languages](https://skillicons.dev/icons?i=java,rust)](https://skillicons.dev)
+[![Programming Languages](https://skillicons.dev/icons?i=java,rust, c)](https://skillicons.dev)
 
 <h3>Secondary languages:</h3>
 
-[![Programming Languages](https://skillicons.dev/icons?i=kotlin,cpp,python,lua)](https://skillicons.dev)
+[![Programming Languages](https://skillicons.dev/icons?i=kotlin,python,lua)](https://skillicons.dev)
 
 <h3>Backend & Frameworks</h3>
 
